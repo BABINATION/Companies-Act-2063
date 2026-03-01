@@ -1,0 +1,1833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Companies Act, 2063 — Complete Study Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700;8..60,800&family=JetBrains+Mono:wght@500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #faf8f4;
+    --surface: #ffffff;
+    --surface2: #f5f2ec;
+    --border: #e5e0d5;
+    --text: #1a1a1a;
+    --text2: #4a4540;
+    --text3: #8a857d;
+    --accent: #b8432f;
+    --accent-bg: #fdf0ed;
+    --blue: #2c5f8a;
+    --blue-bg: #edf3f8;
+    --green: #2d7a4f;
+    --green-bg: #edf7f1;
+    --purple: #6b4fa0;
+    --purple-bg: #f3eefa;
+    --gold: #a07828;
+    --gold-bg: #fdf6e8;
+    --section-marker: #b8432f;
+  }
+  
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    font-size: 15px;
+    -webkit-font-smoothing: antialiased;
+  }
+  
+  /* ===== HEADER ===== */
+  .doc-header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2520 100%);
+    color: white;
+    padding: 60px 24px 50px;
+    text-align: center;
+  }
+  .doc-header h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+  .doc-header .sub {
+    font-size: 1rem;
+    opacity: 0.6;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  .doc-header .meta {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 0.82rem;
+    opacity: 0.5;
+  }
+  
+  /* ===== CONTAINER ===== */
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  /* ===== TABLE OF CONTENTS ===== */
+  .toc {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin: 32px auto;
+    max-width: 780px;
+  }
+  .toc h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text);
+  }
+  .toc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 24px;
+  }
+  .toc a {
+    color: var(--text2);
+    text-decoration: none;
+    font-size: 0.85rem;
+    padding: 4px 0;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    transition: color 0.15s;
+  }
+  .toc a:hover { color: var(--accent); }
+  .toc .sec-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--accent);
+    min-width: 20px;
+  }
+  
+  /* ===== SECTIONS ===== */
+  .topic {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin: 24px auto;
+    overflow: hidden;
+    max-width: 780px;
+  }
+  
+  .topic-header {
+    padding: 22px 28px 18px;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+  .topic-header::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: var(--section-marker);
+    border-radius: 0 2px 2px 0;
+  }
+  .topic-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 4px;
+  }
+  .topic-header h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+  .topic-header .exam-freq {
+    display: inline-block;
+    margin-top: 6px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 3px 10px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .freq-very-high { background: #fde8e5; color: #c0392b; }
+  .freq-high { background: #fdf0e0; color: #d68910; }
+  .freq-medium { background: #e8f4fd; color: #2874a6; }
+  
+  .topic-body {
+    padding: 24px 28px 28px;
+  }
+  
+  .topic-body h3 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+    margin: 24px 0 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .topic-body h3:first-child {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+  
+  .topic-body p {
+    color: var(--text2);
+    margin-bottom: 12px;
+  }
+  
+  .topic-body ul, .topic-body ol {
+    padding-left: 22px;
+    margin-bottom: 14px;
+    color: var(--text2);
+  }
+  .topic-body li { margin-bottom: 6px; }
+  .topic-body li strong { color: var(--text); }
+  
+  /* ===== SPECIAL BOXES ===== */
+  .mnemonic {
+    background: var(--purple-bg);
+    border: 1px solid #e0d4f0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.88rem;
+  }
+  .mnemonic .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--purple);
+    margin-bottom: 4px;
+  }
+  .mnemonic p { color: var(--text2); margin-bottom: 0; }
+  .mnemonic strong { color: var(--purple); }
+  
+  .section-ref {
+    background: var(--accent-bg);
+    border: 1px solid #f0d8d2;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.88rem;
+  }
+  .section-ref .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  .section-ref code {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.82rem;
+    background: white;
+    padding: 1px 6px;
+    border-radius: 4px;
+    color: var(--accent);
+  }
+  
+  .pro-wording {
+    background: var(--green-bg);
+    border: 1px solid #c8e6d4;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.88rem;
+  }
+  .pro-wording .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--green);
+    margin-bottom: 4px;
+  }
+  .pro-wording p { color: var(--text2); margin-bottom: 0; font-style: italic; }
+  
+  .key-rule {
+    background: var(--gold-bg);
+    border: 1px solid #f0deb0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.88rem;
+  }
+  .key-rule .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    margin-bottom: 4px;
+  }
+  
+  .exam-tip {
+    background: var(--blue-bg);
+    border: 1px solid #c8daea;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.88rem;
+  }
+  .exam-tip .label {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--blue);
+    margin-bottom: 4px;
+  }
+  
+  .penalty-box {
+    background: #fdf0ed;
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    margin: 14px 0;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.85rem;
+    color: var(--text2);
+  }
+  .penalty-box strong { color: var(--accent); }
+  
+  /* Comparison table */
+  .comp-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0;
+    font-size: 0.84rem;
+  }
+  .comp-table th {
+    text-align: left;
+    padding: 10px 14px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    font-weight: 600;
+    color: var(--text2);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .comp-table td {
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    color: var(--text2);
+    vertical-align: top;
+  }
+  .comp-table td:first-child { font-weight: 500; color: var(--text); }
+  
+  /* Quick ref list */
+  .quick-ref {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 4px 14px;
+    margin: 12px 0;
+    font-size: 0.86rem;
+  }
+  .quick-ref .sec {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--accent);
+    font-weight: 500;
+    white-space: nowrap;
+    padding-top: 2px;
+  }
+  .quick-ref .desc {
+    color: var(--text2);
+    padding: 2px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  
+  /* SPA Navigation */
+  .topic, .container > div:last-child { display: none; }
+  .topic.active { display: block; }
+  body.show-all .topic, body.show-all .container > div:last-child { display: block; }
+  
+  .back-btn {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    position: fixed;
+    top: 16px;
+    left: 16px;
+    z-index: 100;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--text2);
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: all 0.15s;
+  }
+  .back-btn:hover { color: var(--accent); border-color: var(--accent); }
+  .back-btn.visible { display: flex; }
+  .back-btn svg { width: 14px; height: 14px; }
+  
+  /* Topic nav arrows */
+  .topic-nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 28px 20px;
+    border-top: 1px solid var(--border);
+  }
+  .topic-nav a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+    cursor: pointer;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background 0.15s;
+  }
+  .topic-nav a:hover { background: var(--accent-bg); }
+  .topic-nav a.disabled { opacity: 0.3; pointer-events: none; }
+  
+  /* TOC hover effect */
+  .toc a {
+    padding: 8px 10px;
+    border-radius: 6px;
+    transition: all 0.15s;
+  }
+  .toc a:hover { background: var(--accent-bg); color: var(--accent); }
+  
+  /* Progress indicator in header when viewing section */
+  .reading-progress {
+    display: none;
+    margin-top: 16px;
+    font-size: 0.78rem;
+    opacity: 0.4;
+  }
+  .reading-progress.visible { display: block; }
+
+  /* Print styles */
+  @media print {
+    body { font-size: 11pt; background: white; }
+    .doc-header { background: #333; -webkit-print-color-adjust: exact; }
+    .topic { display: block !important; break-inside: avoid; }
+    .toc { break-after: page; }
+    .back-btn, .topic-nav { display: none !important; }
+  }
+  
+  @media (max-width: 600px) {
+    .doc-header h1 { font-size: 1.7rem; }
+    .toc-grid { grid-template-columns: 1fr; }
+    .topic-body { padding: 18px 20px 22px; }
+    .topic-header { padding: 18px 20px 14px; }
+    .back-btn { top: 10px; left: 10px; padding: 6px 12px; font-size: 0.78rem; }
+  }
+</style>
+</head>
+<body>
+
+<button class="back-btn" id="backBtn" onclick="showTOC()">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+  Contents
+</button>
+
+<div class="doc-header">
+  <h1>Companies Act, 2063</h1>
+  <p class="sub">Everything You Need to Remember — A Complete Study Guide for CAP-III Paper 4</p>
+  <div class="meta">
+    <span>With First Amendment, 2074</span>
+    <span>·</span>
+    <span>~28% of Total Paper Weightage</span>
+    <span>·</span>
+    <span>138 Past Questions (2003–2022)</span>
+  </div>
+</div>
+
+<div class="toc">
+  <h2>Contents</h2>
+  <div class="toc-grid">
+    <a href="#t1"><span class="sec-num">01</span> Incorporation & Types of Companies</a>
+    <a href="#t2"><span class="sec-num">02</span> Memorandum & Articles of Association</a>
+    <a href="#t3"><span class="sec-num">03</span> Pre-incorporation Contracts</a>
+    <a href="#t4"><span class="sec-num">04</span> Prospectus</a>
+    <a href="#t5"><span class="sec-num">05</span> Shares & Share Capital</a>
+    <a href="#t6"><span class="sec-num">06</span> Share Transfer, Pledge & Transmission</a>
+    <a href="#t7"><span class="sec-num">07</span> Calls on Shares</a>
+    <a href="#t8"><span class="sec-num">08</span> Bonus Shares</a>
+    <a href="#t9"><span class="sec-num">09</span> Buyback of Shares</a>
+    <a href="#t10"><span class="sec-num">10</span> Reduction of Share Capital</a>
+    <a href="#t11"><span class="sec-num">11</span> Dividend</a>
+    <a href="#t12"><span class="sec-num">12</span> Debentures</a>
+    <a href="#t13"><span class="sec-num">13</span> Meetings (AGM, EGM, Quorum)</a>
+    <a href="#t14"><span class="sec-num">14</span> Special Resolution Matters</a>
+    <a href="#t15"><span class="sec-num">15</span> Directors & Board of Directors</a>
+    <a href="#t16"><span class="sec-num">16</span> Auditor</a>
+    <a href="#t17"><span class="sec-num">17</span> Liquidation & Winding Up</a>
+    <a href="#t18"><span class="sec-num">18</span> Merger & Amalgamation</a>
+    <a href="#t19"><span class="sec-num">19</span> Holding & Subsidiary Companies</a>
+    <a href="#t20"><span class="sec-num">20</span> Company Secretary</a>
+    <a href="#t21"><span class="sec-num">21</span> De-registration & Cancellation</a>
+    <a href="#t22"><span class="sec-num">22</span> Restriction on Transactions</a>
+    <a href="#t23"><span class="sec-num">23</span> Punishments & Penalties</a>
+    <a href="#glossary"><span class="sec-num">★</span> Professional Language & Glossary</a>
+  </div>
+</div>
+
+<div class="container">
+
+<!-- ==================== TOPIC 1 ==================== -->
+<div class="topic" id="t1">
+  <div class="topic-header" style="--section-marker: #2c5f8a;">
+    <div class="topic-num">Topic 01 · Sections 2–15</div>
+    <h2>Incorporation & Types of Companies</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Types of Companies</h3>
+    <table class="comp-table">
+      <tr><th>Basis</th><th>Private Company</th><th>Public Company</th></tr>
+      <tr><td>Name suffix</td><td>"Private Limited" (Sec 10)</td><td>"Limited" (Sec 10)</td></tr>
+      <tr><td>Min. paid-up capital</td><td>No minimum prescribed</td><td>NRs. 10 million (Sec 11)</td></tr>
+      <tr><td>Min. promoters</td><td>1 person (Sec 3)</td><td>7 persons (Sec 3)</td></tr>
+      <tr><td>Max. shareholders</td><td>101 (Sec 10(b))</td><td>No limit</td></tr>
+      <tr><td>Sale of shares to public</td><td>Not allowed (Sec 10(c))</td><td>Allowed via prospectus</td></tr>
+      <tr><td>Share transfer</td><td>Restricted per AOA</td><td>Freely transferable</td></tr>
+    </table>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Types of Companies</div>
+      <p>Remember <strong>"PONE"</strong> = the 4 types:<br>
+      <strong>P</strong>rivate · <strong>O</strong>ne-person · <strong>N</strong>ot-for-profit · <strong>E</strong>verything else is Public</p>
+    </div>
+
+    <h3>Special Company Types</h3>
+    <ul>
+      <li><strong>One Person Company (Sec 3(3)):</strong> Can be incorporated by a single person. Not required to have min. 3 shareholders. Cannot carry on banking, financial, insurance, stock exchange, pension/mutual fund business.</li>
+      <li><strong>Not-for-Profit Company (Sec 166):</strong> Distributing company = distributes profit to members. Non-distributing company = does NOT distribute profit; uses it for promotion of art, science, education, charity, religion, social welfare. Gets special facilities under prevailing law.</li>
+    </ul>
+
+    <h3>Incorporation Process</h3>
+    <ol>
+      <li><strong>Application (Sec 3):</strong> Apply to Company Registrar's Office (CRO) via electronic transmission with proposed name, MOA, AOA, prescribed fees.</li>
+      <li><strong>Inquiry by CRO (Sec 4):</strong> CRO makes necessary inquiries and checks legal compliance.</li>
+      <li><strong>Registration (Sec 5):</strong> If satisfied, CRO registers the company and issues Certificate of Incorporation.</li>
+    </ol>
+
+    <h3>Refusal of Registration (Sec 6)</h3>
+    <p>CRO may refuse registration if:</p>
+    <ul>
+      <li>Name is identical or similar to existing company</li>
+      <li>Name is likely to be confused with government body</li>
+      <li>Objectives are contrary to prevailing law or public interest</li>
+      <li>Required documents are incomplete or defective</li>
+    </ul>
+
+    <h3>Mandatory Conversion (Sec 12 & 13)</h3>
+    <p>Companies carrying on banking, financial transactions, insurance, stock exchange, pension/mutual fund business <strong>must</strong> be registered as public companies (Sec 12).</p>
+    
+    <div class="key-rule">
+      <div class="label">⚡ Key Rule — First Amendment Change</div>
+      <p>The First Amendment, 2074 <strong>deleted</strong> the mandatory conversion provisions under Sec 13(1)(b), 13(1)(c), and sub-sections (4)-(7). Previously, private companies exceeding certain thresholds were mandatorily required to convert to public. This is no longer the case.</p>
+    </div>
+
+    <h3>Conversion Procedures (Sec 14)</h3>
+    <ul>
+      <li><strong>Public → Private:</strong> Pass special resolution → Apply to CRO → All assets and liabilities transfer to converted entity.</li>
+      <li><strong>Private → Public:</strong> Pass special resolution → Meet minimum capital (NRs. 10 million) → Apply to CRO with necessary documents.</li>
+    </ul>
+
+    <div class="section-ref">
+      <div class="label">📌 Key Sections to Remember</div>
+      <div class="quick-ref">
+        <span class="sec">Sec 2</span><span class="desc">Definitions (subsidiary, bonus share, close relative, etc.)</span>
+        <span class="sec">Sec 3</span><span class="desc">Application for incorporation</span>
+        <span class="sec">Sec 5</span><span class="desc">Registration and certificate of incorporation</span>
+        <span class="sec">Sec 6</span><span class="desc">Refusal of registration</span>
+        <span class="sec">Sec 10</span><span class="desc">Private company characteristics</span>
+        <span class="sec">Sec 11</span><span class="desc">Minimum paid-up capital</span>
+        <span class="sec">Sec 12</span><span class="desc">Mandatory public companies for specific businesses</span>
+        <span class="sec">Sec 14</span><span class="desc">Conversion procedures</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 2 ==================== -->
+<div class="topic" id="t2">
+  <div class="topic-header">
+    <div class="topic-num">Topic 02 · Sections 16–21</div>
+    <h2>Memorandum & Articles of Association</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Memorandum of Association (MOA) — Sec 18</h3>
+    <p>The MOA is the <strong>constitution/charter</strong> of the company. It must state:</p>
+    <ol>
+      <li>Name of the company</li>
+      <li>Main objectives of the company</li>
+      <li>Registered office address</li>
+      <li>Authorized and issued capital</li>
+      <li>Number and face value of shares</li>
+      <li>Liability of shareholders</li>
+      <li>Details of promoters (name, address, occupation, shares subscribed)</li>
+      <li>Whether promoter receives shares for consideration other than cash (Sec 18(2)(a))</li>
+    </ol>
+    
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — MOA Contents</div>
+      <p><strong>"NORMAL PS"</strong>: <strong>N</strong>ame · <strong>O</strong>bjectives · <strong>R</strong>egistered Office · <strong>M</strong>oney (Capital) · <strong>A</strong>mount (Face value) · <strong>L</strong>iability · <strong>P</strong>romoter details · <strong>S</strong>hare consideration</p>
+    </div>
+
+    <h3>Articles of Association (AOA) — Sec 19</h3>
+    <p>The AOA contains the <strong>internal rules and regulations</strong> for the company's management. It governs:</p>
+    <ul>
+      <li>Share transfer procedures</li>
+      <li>Board meeting procedures</li>
+      <li>Director appointment/removal process</li>
+      <li>Dividend distribution rules</li>
+      <li>General meeting procedures</li>
+    </ul>
+
+    <h3>Amendment of MOA/AOA (Sec 21)</h3>
+    <p>A company may amend its MOA or AOA by adopting a <strong>special resolution</strong> in the general meeting. After amendment:</p>
+    <ul>
+      <li>File a copy of the special resolution with CRO within 30 days</li>
+      <li>Submit amended MOA/AOA to CRO</li>
+      <li>CRO registers the amendment if satisfied</li>
+    </ul>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording for Exams</div>
+      <p>"The Memorandum of Association, being the fundamental document of the company, defines its identity, objectives, and powers. As per Section 18 of the Companies Act, 2063, the MOA shall state the following matters..."</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 3 ==================== -->
+<div class="topic" id="t3">
+  <div class="topic-header">
+    <div class="topic-num">Topic 03 · Section 17</div>
+    <h2>Pre-incorporation Contracts</h2>
+    <span class="exam-freq freq-high">High Frequency · 17 mentions</span>
+  </div>
+  <div class="topic-body">
+    <h3>The Core Rule</h3>
+    <p><strong>Section 17(1):</strong> A contract made <strong>prior to the incorporation</strong> of a company shall be a <strong>proposed contract only</strong>, and such contract shall <strong>not be binding</strong> upon the company.</p>
+
+    <h3>Who is Liable?</h3>
+    <p><strong>Section 17(2):</strong> If, prior to the incorporation of a company, any person carries on any transaction or borrows money on behalf of the company to be incorporated, that <strong>person shall be personally liable</strong> for the same.</p>
+
+    <h3>When Can the Company be Bound?</h3>
+    <p><strong>Section 17(3):</strong> The company may ratify the pre-incorporation contract after incorporation. If the company ratifies or endorses such act:</p>
+    <ul>
+      <li>The transaction becomes <strong>binding on the company</strong></li>
+      <li>The person who carried out the act is <strong>released from personal liability</strong></li>
+    </ul>
+
+    <h3>Role of MOA (Sec 18)</h3>
+    <p>As per Section 18(c), the company may be made liable for pre-incorporation contracts <strong>by prescribing the provision in MOA and AOA</strong> that the company will be bound by such contracts after incorporation.</p>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Pre-incorporation</div>
+      <p><strong>"PPR"</strong> = <strong>P</strong>roposed only → <strong>P</strong>erson personally liable → <strong>R</strong>atification releases person</p>
+    </div>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording for Exams</div>
+      <p>"As per Section 17(1) of the Companies Act, 2063, a contract made prior to the incorporation of a company shall be a proposed contract only, and such contract shall not be binding upon the company. The person who has incurred any amount for the company, himself/herself shall be personally liable for such pre-incorporation contract. However, if after its incorporation, the company ratifies or endorses such act or action, that transaction shall be binding on the company and the person carrying out such act shall be released from personal liability."</p>
+    </div>
+
+    <div class="exam-tip">
+      <div class="label">💡 Exam Tip</div>
+      <p>This topic almost always appears as a <strong>case-based question</strong>. The pattern is: "Mr. X made a contract before incorporation. Is the company liable?" Always answer using the 3-step structure: (1) State Sec 17(1) — proposed only; (2) State Sec 17(2) — personal liability; (3) Apply — did the company ratify? If yes → company bound. If no → person liable.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 4 ==================== -->
+<div class="topic" id="t4">
+  <div class="topic-header">
+    <div class="topic-num">Topic 04 · Sections 23–26</div>
+    <h2>Prospectus</h2>
+    <span class="exam-freq freq-high">High Frequency · 100+ mentions</span>
+  </div>
+  <div class="topic-body">
+    <h3>Obligation to Publish (Sec 23)</h3>
+    <p>A public company shall publish its <strong>prospectus prior to issuing its securities publicly</strong>. It shall be the duty of the company to abide by the matters contained in the published prospectus.</p>
+
+    <h3>Liability for False Statements in Prospectus (Sec 24)</h3>
+    <p>If the published prospectus contains <strong>false statements made maliciously or deliberately</strong> and any person sustains loss or damage by reason of subscribing securities on the faith of that prospectus:</p>
+    <ul>
+      <li>The <strong>directors who signed</strong> the prospectus shall be <strong>personally liable</strong> to pay compensation</li>
+    </ul>
+    
+    <h3>Defenses Available (Sec 24)</h3>
+    <p>A director shall <strong>not be liable</strong> if he/she proves:</p>
+    <ol>
+      <li>Withdrew consent before publication and published a notice</li>
+      <li>The prospectus was published without his/her knowledge or consent</li>
+      <li>On becoming aware of false statement, published a notice informing the public prior to sale/allotment</li>
+      <li>Did not know and could not reasonably have known that the statement was false</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Defenses against Prospectus Liability</div>
+      <p><strong>"WUNK"</strong>: <strong>W</strong>ithdrew consent · <strong>U</strong>naware (without knowledge) · <strong>N</strong>otice published upon discovery · <strong>K</strong>new nothing (could not reasonably know)</p>
+    </div>
+
+    <div class="penalty-box">
+      <strong>Penalty (Sec 160):</strong> Any officer who publishes a prospectus containing false statements maliciously or deliberately shall be punished with a fine not exceeding NRs. 50,000 or imprisonment up to 2 years or both.
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 5 ==================== -->
+<div class="topic" id="t5">
+  <div class="topic-header">
+    <div class="topic-num">Topic 05 · Sections 27–30, 56, 63–65</div>
+    <h2>Shares & Share Capital</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Application for Shares (Sec 27)</h3>
+    <ul>
+      <li>In inviting application by a public company, <strong>no amount exceeding 50% of face value</strong> shall be demanded with the application</li>
+      <li>Nominal/face value of shares of a public company shall be <strong>NRs. 50 per share</strong> or equivalent to such amount exceeding NRs. 50 as is divisible by 10 — Sec 27(2)</li>
+    </ul>
+
+    <h3>Allotment of Shares (Sec 28)</h3>
+    <p>Shares shall be allotted within the time mentioned in the prospectus. If not allotted within the specified time, the amount received shall be returned with interest.</p>
+
+    <h3>Shares at Premium (Sec 29)</h3>
+    <p>A company may issue shares at a premium, with prior approval of the CRO, in the following circumstances:</p>
+    <ol>
+      <li>Any public company entitled to issue securities to general public</li>
+      <li>By adopting a special resolution in the general meeting</li>
+      <li>The premium amount shall be transferred to a <strong>share premium account</strong></li>
+    </ol>
+
+    <h3>Shares with Different Rights (Sec 30)</h3>
+    <p>A company may issue various classes of shares with different rights by making provision in its MOA and AOA. If rights are adversely affected, dissatisfied shareholders holding at least 5% of shares may apply to the Court within 45 days.</p>
+
+    <h3>Shares at Discount (Sec 64)</h3>
+    <p><strong>General Rule:</strong> A company shall <strong>NOT</strong> issue or sell shares at a discount — Sec 64(1).</p>
+    <p><strong>Exceptions:</strong> A company may issue shares at discount by adopting a special resolution for:</p>
+    <ul>
+      <li>Issuing shares to its employees (sweat equity)</li>
+      <li>Exchanging shares for acquisition of assets/business</li>
+    </ul>
+
+    <h3>Preference Shares (Sec 65)</h3>
+    <p>A company may issue preference shares as provided in the Act, MOA, or AOA.</p>
+    <ul>
+      <li>Preference shares carry priority in <strong>dividend distribution</strong> and <strong>return of capital on winding up</strong></li>
+      <li>Except as provided in AOA, preference shareholders shall <strong>not have voting rights</strong> — Sec 65(2)</li>
+      <li>Preference shares must be <strong>redeemed within 20 years</strong> of issue — Sec 65(3)</li>
+    </ul>
+
+    <h3>Business Commencement Certificate (Sec 63)</h3>
+    <p>No public company shall commence business without obtaining CRO approval. Apply with audited report, details of allotment, and statutory declaration.</p>
+
+    <h3>Substantial vs. Minor Shareholders (Sec 50)</h3>
+    <table class="comp-table">
+      <tr><th>Substantial Shareholder</th><th>Minor Shareholder</th></tr>
+      <tr>
+        <td>Holds ordinary shares with full voting rights ≥ <strong>5% of paid-up capital</strong> (public) or ≥ <strong>10%</strong> (private) — Sec 50(1)</td>
+        <td>Any shareholder other than a substantial shareholder</td>
+      </tr>
+      <tr>
+        <td>Must inform company and CRO within 15 days of acquiring/disposing such shares</td>
+        <td>Protected under minority shareholder protection provisions</td>
+      </tr>
+    </table>
+
+    <div class="section-ref">
+      <div class="label">📌 Key Sections Quick Reference</div>
+      <div class="quick-ref">
+        <span class="sec">Sec 27</span><span class="desc">Application money ≤ 50% of face value; Face value ≥ NRs. 50</span>
+        <span class="sec">Sec 29</span><span class="desc">Issue of shares at premium (special resolution + CRO approval)</span>
+        <span class="sec">Sec 30</span><span class="desc">Shares with different rights</span>
+        <span class="sec">Sec 50</span><span class="desc">Substantial shareholder (≥5% public, ≥10% private)</span>
+        <span class="sec">Sec 56</span><span class="desc">Issue of shares to existing shareholders (right shares)</span>
+        <span class="sec">Sec 63</span><span class="desc">Business commencement certificate</span>
+        <span class="sec">Sec 64</span><span class="desc">No shares at discount (except employees/acquisition)</span>
+        <span class="sec">Sec 65</span><span class="desc">Preference shares (priority dividend, redeem within 20 yrs)</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 6 ==================== -->
+<div class="topic" id="t6">
+  <div class="topic-header">
+    <div class="topic-num">Topic 06 · Sections 42–46</div>
+    <h2>Share Transfer, Pledge & Transmission</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Right to Sell & Pledge (Sec 42)</h3>
+    <p>Shares or debentures of a company may be <strong>sold or pledged as movable property</strong>, subject to the Act, MOA, and AOA.</p>
+
+    <h3>Transfer Process (Sec 43)</h3>
+    <ol>
+      <li>Buyer applies to the registered office with prescribed format and fees</li>
+      <li>Company records the transfer in the shareholder register</li>
+      <li>Transfer becomes effective from the date of recording</li>
+    </ol>
+
+    <h3>Restrictions on Transfer (Sec 44)</h3>
+    <p>A company may <strong>refuse</strong> to record a transfer or pledge in the following circumstances:</p>
+    <ul>
+      <li>Shares are not fully paid up</li>
+      <li>Company has a lien on the shares</li>
+      <li>Transfer is prohibited by Court order</li>
+      <li>Transfer contravenes MOA, AOA, or any law</li>
+      <li>Legal formalities are incomplete</li>
+    </ul>
+
+    <div class="key-rule">
+      <div class="label">⚡ Key Rule — Private vs Public Transfer</div>
+      <p><strong>Private Company (Sec 10(c)):</strong> Cannot sell shares to public. Share transfer is restricted per AOA.<br>
+      <strong>Public Company:</strong> Shares are freely transferable. Listing on stock exchange further facilitates transfer.</p>
+    </div>
+
+    <h3>Shareholder Register (Sec 46)</h3>
+    <ul>
+      <li>Company must maintain register at its registered office — Sec 46(1)</li>
+      <li>Register can be closed for inspection: max <strong>45 days</strong> per year, with <strong>7 days advance notice</strong> in national newspaper — Sec 46(4)</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 7 ==================== -->
+<div class="topic" id="t7">
+  <div class="topic-header">
+    <div class="topic-num">Topic 07 · Sections 53–55</div>
+    <h2>Calls on Shares</h2>
+    <span class="exam-freq freq-high">High Frequency · 13 mentions</span>
+  </div>
+  <div class="topic-body">
+    <h3>Making Calls (Sec 53)</h3>
+    <ol>
+      <li>An amount for a share shall be paid as called by the company from time to time</li>
+      <li>If shareholder fails to pay within the period specified in <strong>first call notice</strong>:</li>
+      <li>A <strong>second notice</strong> shall be sent giving <strong>3 additional months</strong>, specifying clearly that failure to pay will result in forfeiture of shares</li>
+      <li>If still unpaid after 3 months, shares may be <strong>forfeited</strong> — Sec 53(5)</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Calls Procedure</div>
+      <p><strong>"F-3-F"</strong>: <strong>F</strong>irst call → <strong>3</strong> months second notice → <strong>F</strong>orfeiture</p>
+    </div>
+
+    <h3>Interest on Unpaid Calls</h3>
+    <p>If a shareholder fails to pay the called amount within time, interest at the prescribed rate shall be payable from the due date until actual payment.</p>
+
+    <h3>Forfeited Shares</h3>
+    <p>Forfeited shares may be re-issued or cancelled. The shareholder whose shares are forfeited loses all rights related to those shares but remains liable for unpaid amount.</p>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording</div>
+      <p>"As per Section 53(1) and (2) of the Companies Act, 2063, an amount for a share shall be paid as called by the company from time to time. Section 53(3) further provides that if a shareholder fails to pay the sum called and payable in respect of the share within the specified period, a second notice shall be sent giving an additional period of three months, clearly specifying that failure to pay shall result in forfeiture of such shares."</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 8 ==================== -->
+<div class="topic" id="t8">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 08 · Section 179</div>
+    <h2>Bonus Shares</h2>
+    <span class="exam-freq freq-very-high">Very High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Definition (Sec 2(q))</h3>
+    <p>"Bonus share" means a share issued as an <strong>additional share to shareholders by capitalizing the savings earned from profits or the reserve fund</strong> of the company.</p>
+
+    <h3>Conditions for Issue (Sec 179)</h3>
+    <ol>
+      <li>Company must adopt a <strong>special resolution</strong> in the general meeting</li>
+      <li>Can be issued <strong>only out of the amount available for distribution as dividend</strong></li>
+      <li>Company shall give information to CRO <strong>before</strong> issuing bonus shares</li>
+    </ol>
+
+    <div class="key-rule">
+      <div class="label">⚡ Critical Rules</div>
+      <p><strong>Cannot issue bonus shares from revaluation of assets.</strong> This is a very common exam question. Bonus shares must come from distributable profits or free reserves — never from asset revaluation surplus.</p>
+    </div>
+
+    <h3>Benefits of Bonus Shares</h3>
+    <ul>
+      <li>Fund flow is not adversely affected</li>
+      <li>Market value of shares comes down to nominal value (making shares more accessible)</li>
+      <li>Market value of member's total holding increases</li>
+      <li>It is a reward without cash outflow</li>
+    </ul>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording</div>
+      <p>"As per Section 179(1) of the Companies Act, 2063, a company may, by adopting a special resolution in the general meeting, issue bonus shares to its shareholders, out of the amount available for the distribution as dividend. Section 179(2) further provides that where a company is to issue bonus shares, the company shall give information thereof to the Office before issuing such shares."</p>
+    </div>
+
+    <div class="exam-tip">
+      <div class="label">💡 Exam Pattern</div>
+      <p>This topic often appears as: "Chairman issued bonus shares after revaluation of assets. Is it valid?" — The answer is always NO. Cite Sec 179(1) — bonus shares can ONLY come from "amount available for distribution as dividend," not from revaluation surplus.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 9 ==================== -->
+<div class="topic" id="t9">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 09 · Section 61</div>
+    <h2>Buyback of Shares</h2>
+    <span class="exam-freq freq-very-high">Very High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>General Rule (Sec 61(1))</h3>
+    <p>No company shall purchase its own shares (buyback) or lend money against security of its own shares.</p>
+
+    <h3>Exceptions — When Buyback is Allowed (Sec 61(2))</h3>
+    <p>Notwithstanding Sec 61(1), a company may buyback shares out of its <strong>free reserves available for distribution as dividends</strong>, by giving information to CRO, in these circumstances:</p>
+    <ol>
+      <li>Where the shares are <strong>fully paid up</strong></li>
+      <li>Where shares of public company have been <strong>listed in Securities Board</strong></li>
+      <li>Where buyback has been <strong>authorized by its AOA</strong></li>
+      <li>Where a <strong>special resolution</strong> has been adopted in general meeting</li>
+      <li>Where the ratio of debt (secured and unsecured) owed by the company after buyback is <strong>not more than twice</strong> the paid-up capital and general reserve fund</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — 5 Conditions for Buyback</div>
+      <p><strong>"FLASH-D"</strong>: <strong>F</strong>ully paid up · <strong>L</strong>isted in Securities Board · <strong>A</strong>OA authorization · <strong>S</strong>pecial resolution · <strong>H</strong>alf — debt ratio not more than 2x (think: debt not more than <strong>d</strong>ouble)</p>
+    </div>
+
+    <h3>Methods of Buyback (Sec 61(4))</h3>
+    <ul>
+      <li>Purchasing from the <strong>stock exchange</strong></li>
+      <li>Purchasing from the <strong>concerned employee</strong> of the company (shares allotted to them)</li>
+      <li>Purchasing from <strong>shareholders at large on pro-rata basis</strong></li>
+    </ul>
+
+    <h3>Post-Buyback Obligations</h3>
+    <ul>
+      <li><strong>Sec 61(5):</strong> Notify CRO within <strong>30 days</strong> — number of shares bought back, amount paid, and other details</li>
+      <li><strong>Sec 61(7):</strong> Cancel shares within <strong>120 days</strong> of buyback</li>
+      <li><strong>Sec 61(8):</strong> Cannot re-issue shares of that class (except bonus shares or payment of liability) prior to <strong>2 years</strong> after buyback</li>
+      <li><strong>Sec 61(9):</strong> No public company shall buyback in a manner that <strong>minimum shareholders or minimum paid-up capital</strong> becomes less than required</li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Post-Buyback Deadlines</div>
+      <p><strong>"30-120-2"</strong>: Notify CRO in <strong>30</strong> days · Cancel shares in <strong>120</strong> days · No re-issue for <strong>2</strong> years</p>
+    </div>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording</div>
+      <p>"As per Section 61(1) of the Companies Act, 2063, no company shall purchase its own shares or lend money against security of its own shares. However, Section 61(2) provides exceptions. Notwithstanding anything contained in Sub-section (1), in the following circumstances, a company may buy back its shares out of its free reserves available for being distributed as dividends, by giving information to the Office..."</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 10 ==================== -->
+<div class="topic" id="t10">
+  <div class="topic-header">
+    <div class="topic-num">Topic 10 · Sections 57–60</div>
+    <h2>Reduction of Share Capital</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Procedure (Sec 57)</h3>
+    <ol>
+      <li>Adopt a <strong>special resolution</strong> at general meeting</li>
+      <li>Obtain <strong>approval of the Court</strong></li>
+      <li>Court shall publish public notice and consider creditor objections</li>
+      <li>Amend MOA/AOA accordingly</li>
+    </ol>
+
+    <h3>Methods of Reduction</h3>
+    <ul>
+      <li>Extinguishing or reducing liability on unpaid share capital</li>
+      <li>Cancelling paid-up capital which is lost or unrepresented by available assets</li>
+      <li>Paying off any paid-up capital which is in excess of the company's needs</li>
+      <li>Redemption of redeemable preference shares</li>
+      <li>Buyback of own shares under Sec 61</li>
+    </ul>
+
+    <h3>Liability of Shareholders (Sec 59)</h3>
+    <p>A shareholder (past or present) shall not be liable beyond the difference between the amount actually paid and the reduced amount of the share. Exception: If the list of creditors submitted to Court omitted any creditor, and after the Court's order, that creditor's debt remains unpaid → every person who was a shareholder on the date of the order shall be liable to contribute.</p>
+
+    <h3>Net Worth Below 50% (Sec 60)</h3>
+    <p>If net worth of a public company is reduced to <strong>half or less of paid-up capital</strong>:</p>
+    <ul>
+      <li>Directors must prepare a strategy within <strong>30 days</strong></li>
+      <li>Present an appropriate report at a general meeting convened within <strong>60 days</strong></li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Net Worth Crisis</div>
+      <p><strong>"30-60 Rule"</strong>: Strategy in <strong>30</strong> days · Meeting in <strong>60</strong> days when net worth drops below 50%</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 11 ==================== -->
+<div class="topic" id="t11">
+  <div class="topic-header">
+    <div class="topic-num">Topic 11 · Section 182</div>
+    <h2>Dividend</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Distribution Rules (Sec 182)</h3>
+    <ol>
+      <li>Dividend shall be distributed within <strong>45 days</strong> of the decision</li>
+      <li>If not distributed within time → distribute with <strong>interest at prescribed rate</strong></li>
+      <li>Person whose name is in shareholder register at time of declaration (or legal heir) is entitled</li>
+      <li>Company shall <strong>not pay dividend except out of profits</strong> set aside for distribution</li>
+      <li>Before declaring dividend, company must provide for all expenses including <strong>depreciation</strong></li>
+    </ol>
+
+    <div class="key-rule">
+      <div class="label">⚡ Critical Rules</div>
+      <p>(1) Dividend ONLY from profits — never from capital. (2) Must be distributed within 45 days. (3) Must deduct depreciation before declaring. (4) NRB/regulatory body may give necessary directives on dividend.</p>
+    </div>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Dividend Rules</div>
+      <p><strong>"45-PD"</strong>: <strong>45</strong> days deadline · Only from <strong>P</strong>rofits · After <strong>D</strong>epreciation</p>
+    </div>
+
+    <div class="penalty-box">
+      <strong>Penalty (Sec 160):</strong> If the Chief Financial Executive prepares accounts by overstating assets/profit for the purpose of declaring dividend — punished with fine up to NRs. 50,000 or imprisonment up to 2 years or both.
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 12 ==================== -->
+<div class="topic" id="t12">
+  <div class="topic-header">
+    <div class="topic-num">Topic 12 · Sections 36–41</div>
+    <h2>Debentures</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Power to Issue (Sec 36)</h3>
+    <p>A company may, subject to its MOA and AOA, issue debentures with the approval of the general meeting. Debentures may be issued with:</p>
+    <ul>
+      <li><strong>Fixed or floating charge</strong> on the assets of the company</li>
+      <li>A <strong>trust deed</strong> may be created for security of debenture holders</li>
+    </ul>
+
+    <h3>Types of Debentures</h3>
+    <ul>
+      <li><strong>Secured debentures:</strong> Backed by a charge on company assets</li>
+      <li><strong>Unsecured/naked debentures:</strong> No charge — based on company's creditworthiness</li>
+      <li><strong>Convertible debentures:</strong> Can be converted into shares</li>
+      <li><strong>Redeemable debentures:</strong> Repaid at specified date</li>
+    </ul>
+
+    <h3>Register of Debenture Holders (Sec 40)</h3>
+    <p>Company must maintain a register of debenture holders at its registered office, similar to shareholder register.</p>
+
+    <h3>Key Difference: Shares vs. Debentures</h3>
+    <table class="comp-table">
+      <tr><th>Basis</th><th>Shares</th><th>Debentures</th></tr>
+      <tr><td>Nature</td><td>Ownership capital</td><td>Borrowed capital / debt</td></tr>
+      <tr><td>Return</td><td>Dividend (from profits)</td><td>Interest (fixed, regardless of profit)</td></tr>
+      <tr><td>Voting rights</td><td>Yes (equity)</td><td>No</td></tr>
+      <tr><td>Repayment priority</td><td>Last (after creditors)</td><td>Before shareholders</td></tr>
+      <tr><td>Risk</td><td>Higher</td><td>Lower</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 13 ==================== -->
+<div class="topic" id="t13">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 13 · Sections 66–82</div>
+    <h2>Meetings — AGM, EGM, Quorum, Proxy</h2>
+    <span class="exam-freq freq-very-high">Very High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Annual General Meeting — AGM</h3>
+    <ul>
+      <li><strong>First AGM (Sec 76(1)):</strong> Within <strong>1 year</strong> of obtaining business commencement certificate</li>
+      <li><strong>Subsequent AGMs (Sec 76(2)):</strong> Within <strong>6 months</strong> after close of financial year</li>
+      <li><strong>Gap between two AGMs:</strong> Not more than <strong>15 months</strong></li>
+      <li><strong>Notice period (Sec 67(2)):</strong> At least <strong>21 days</strong> advance notice for AGM</li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — AGM Timelines</div>
+      <p><strong>"1-6-15-21"</strong>: First AGM = <strong>1</strong> year · Next AGMs = <strong>6</strong> months · Gap = <strong>15</strong> months · Notice = <strong>21</strong> days</p>
+    </div>
+
+    <h3>Matters at AGM (Sec 77)</h3>
+    <p>Directors shall present at AGM:</p>
+    <ul>
+      <li>Audited annual financial statements</li>
+      <li>Auditor's report</li>
+      <li>Director's report</li>
+    </ul>
+
+    <h3>Return of AGM (Sec 80)</h3>
+    <p>Every public company shall, within <strong>30 days</strong> of the AGM, forward a return to CRO indicating: number of shareholders attending, resolutions passed, dividend declared, auditor appointed, and directors elected.</p>
+
+    <h3>Extra-ordinary General Meeting — EGM (Sec 82)</h3>
+    <p>EGM may be convened:</p>
+    <ol>
+      <li>If the <strong>BOD</strong> deems necessary</li>
+      <li>If <strong>auditor</strong> recommends during course of examination</li>
+      <li>If shareholders holding at least <strong>10% of paid-up capital</strong> demand in writing, stating the objective — BOD must convene EGM within <strong>30 days</strong></li>
+      <li>If BOD fails to convene → demanding shareholders may convene it themselves</li>
+      <li><strong>CRO may direct</strong> the company to convene EGM</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Who Can Call EGM</div>
+      <p><strong>"BASIC"</strong>: <strong>B</strong>oard of Directors · <strong>A</strong>uditor · <strong>S</strong>hareholders (10%) · <strong>I</strong>nterested parties · <strong>C</strong>RO direction</p>
+    </div>
+
+    <p><strong>Notice period for EGM:</strong> At least <strong>15 days</strong> — Sec 67(2)</p>
+
+    <h3>Quorum (Sec 73)</h3>
+    <table class="comp-table">
+      <tr><th>Company Type</th><th>Quorum Requirement</th></tr>
+      <tr><td>Private Company</td><td>As per AOA</td></tr>
+      <tr><td>Public Company</td><td>Shareholders representing <strong>51% of total shares</strong> entitled to vote, present in person or by proxy</td></tr>
+      <tr><td>Adjourned Meeting</td><td>Those present shall be deemed quorum (after 2 adjournments)</td></tr>
+    </table>
+
+    <h3>Proxy (Sec 71)</h3>
+    <ul>
+      <li>Shareholder may appoint proxy unless AOA prohibits</li>
+      <li>Proxy notice must be given to company at least <strong>48 hours</strong> before meeting</li>
+      <li>A director shall NOT be entitled to vote as proxy on matters involving his/her own interest</li>
+    </ul>
+
+    <h3>Voting Restrictions (Sec 70)</h3>
+    <p>No person shall attend or vote at a general meeting on matters involving:</p>
+    <ul>
+      <li>His/her own appointment, removal, salary, or terms of service</li>
+      <li>Any contract in which he/she has personal interest</li>
+      <li>Where a BFI has legal action against a shareholder (borrower) → that shareholder cannot vote</li>
+    </ul>
+
+    <div class="section-ref">
+      <div class="label">📌 Key Numbers to Remember</div>
+      <div class="quick-ref">
+        <span class="sec">21 days</span><span class="desc">AGM notice period</span>
+        <span class="sec">15 days</span><span class="desc">EGM notice period</span>
+        <span class="sec">6 months</span><span class="desc">AGM after financial year close</span>
+        <span class="sec">15 months</span><span class="desc">Maximum gap between two AGMs</span>
+        <span class="sec">30 days</span><span class="desc">Return of AGM to CRO / BOD to convene EGM after demand</span>
+        <span class="sec">10%</span><span class="desc">Shareholders can demand EGM</span>
+        <span class="sec">51%</span><span class="desc">Quorum for public company</span>
+        <span class="sec">48 hours</span><span class="desc">Proxy notice before meeting</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 14 ==================== -->
+<div class="topic" id="t14">
+  <div class="topic-header">
+    <div class="topic-num">Topic 14 · Section 83</div>
+    <h2>Special Resolution Matters</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>What is a Special Resolution? (Sec 74)</h3>
+    <p>A resolution which requires approval of shareholders representing <strong>75% of total shares present and voting</strong> in favor of the resolution.</p>
+
+    <h3>Matters Requiring Special Resolution (Sec 83)</h3>
+    <ol>
+      <li>Increasing the <strong>authorized capital</strong></li>
+      <li>Decreasing or altering <strong>share capital</strong></li>
+      <li>Altering the <strong>name or main objectives</strong></li>
+      <li><strong>Amalgamating</strong> one company into another</li>
+      <li>Issuing <strong>bonus shares</strong></li>
+      <li><strong>Buying back</strong> own shares</li>
+      <li>Selling substantial part of business/assets (>50%)</li>
+      <li>Operating or investing in <strong>sector not mentioned in objectives</strong></li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Special Resolution Matters</div>
+      <p><strong>"I DAAM BBS"</strong>:<br>
+      <strong>I</strong>ncrease capital · <strong>D</strong>ecrease capital · <strong>A</strong>lter name/objectives · <strong>A</strong>malgamation · <strong>M</strong>ajor asset sale · <strong>B</strong>onus shares · <strong>B</strong>uyback · <strong>S</strong>ector change</p>
+    </div>
+
+    <h3>Matters Requiring Special Resolution under Sec 105</h3>
+    <p>BOD of public companies (or private companies with bank loans) shall NOT, except with special resolution:</p>
+    <ul>
+      <li>Sell, lease, or dispose of substantial assets or undertaking</li>
+      <li>Make decision on voluntary liquidation</li>
+      <li>Make decision to amalgamate with another company</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 15 ==================== -->
+<div class="topic" id="t15">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 15 · Sections 86–107</div>
+    <h2>Directors & Board of Directors</h2>
+    <span class="exam-freq freq-very-high">Very High Frequency · Most Tested Topic</span>
+  </div>
+  <div class="topic-body">
+    <h3>Composition of Board (Sec 86)</h3>
+    <table class="comp-table">
+      <tr><th>Aspect</th><th>Private Company</th><th>Public Company</th></tr>
+      <tr><td>Min. directors</td><td>1 (or as per AOA)</td><td>3</td></tr>
+      <tr><td>Max. directors</td><td>11</td><td>11</td></tr>
+      <tr><td>Independent directors</td><td>Not required</td><td>At least 1 (if ≤7 directors) or 2 (if >7 directors)</td></tr>
+    </table>
+
+    <h3>Qualification (Sec 88)</h3>
+    <ul>
+      <li>Must hold <strong>qualification shares</strong> as specified in AOA (except professional directors under Sec 86(3) and alternate directors under Sec 87(2))</li>
+    </ul>
+
+    <h3>Disqualification of Directors (Sec 89)</h3>
+    <p><strong>13 grounds under Sec 89(1)</strong> — A person shall NOT be qualified as director if:</p>
+    <ol>
+      <li>(a) Under <strong>21 years</strong> of age</li>
+      <li>(b) <strong>Unsound mind</strong></li>
+      <li>(c) <strong>Undischarged insolvent</strong></li>
+      <li>(d) Convicted of offense involving <strong>moral turpitude</strong> (period of 1 year not lapsed from sentence under Sec 160, or 6 months under Sec 161)</li>
+      <li>(e) Not holding <strong>qualification shares</strong></li>
+      <li>(f) <strong>Absent from 3 consecutive</strong> board meetings without notice</li>
+      <li>(g) Already a <strong>director, substantial shareholder, employee, auditor, or advisor</strong> of another company having interest in transaction with the company</li>
+      <li>(h-m) Other statutory bars including having unpaid dues, being CRO defaulter, etc.</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Director Disqualification</div>
+      <p><strong>"A-U-I-M-Q-A-D"</strong>:<br>
+      <strong>A</strong>ge (under 21) · <strong>U</strong>nsound mind · <strong>I</strong>nsolvent · <strong>M</strong>oral turpitude conviction · <strong>Q</strong>ualification shares lacking · <strong>A</strong>bsent 3 meetings · <strong>D</strong>irector of conflicting company</p>
+    </div>
+
+    <h3>Independent Director Disqualification (Sec 89(2))</h3>
+    <p>Additional bars for independent directors — shall NOT be eligible if:</p>
+    <ul>
+      <li>Shareholder of the concerned company</li>
+      <li>Does not have bachelor's degree + 10 years experience</li>
+      <li>Officer, auditor, or employee of the concerned company (or within 3 years of retirement)</li>
+      <li>Close relative of officer of the concerned company</li>
+      <li>Auditor or employee of holding/subsidiary company</li>
+    </ul>
+
+    <h3>Duties of Directors (Sec 92) — Declaration</h3>
+    <p>A director shall, within <strong>15 days</strong> of assuming office, disclose in writing:</p>
+    <ol>
+      <li>Any direct involvement or personal interest in any transaction of the company</li>
+      <li>Directorship or interest in any other company</li>
+      <li>Shareholding in the company and related companies</li>
+    </ol>
+
+    <h3>Managing Director (Sec 96)</h3>
+    <ul>
+      <li>BOD may appoint from amongst themselves</li>
+      <li>Tenure: NOT more than <strong>4 years</strong> at a time (renewable)</li>
+    </ul>
+
+    <h3>Board Meeting — Quorum (Sec 97)</h3>
+    <p>Quorum for BOD meeting: at least <strong>51%</strong> of total directors.</p>
+
+    <h3>Notice of Board Meeting (Sec 98)</h3>
+    <ul>
+      <li>Company secretary/chairman/CEO shall call the meeting</li>
+      <li>If <strong>25% of directors</strong> give written notice → meeting must be called within 15 days</li>
+    </ul>
+
+    <h3>Remuneration (Sec 91)</h3>
+    <ul>
+      <li>Meeting allowance, monthly remuneration, travel allowance as determined by <strong>general meeting</strong></li>
+      <li>Full-time directors may receive up to <strong>3% of net profit</strong> as performance incentive (requires special resolution)</li>
+    </ul>
+
+    <h3>Powers of BOD (Sec 95)</h3>
+    <p>Subject to the Act, AOA, and general meeting decisions, directors shall manage <strong>all transactions</strong> of the company. BOD may delegate powers to managing director, committee, or any officer.</p>
+
+    <h3>Restrictions — Sec 105 (Public Companies / Private with Bank Loans)</h3>
+    <p>BOD shall NOT, without special resolution, carry out:</p>
+    <ul>
+      <li>Sale, lease, or disposal of substantial part of business/assets</li>
+      <li>Voluntary liquidation</li>
+      <li>Amalgamation with another company</li>
+    </ul>
+
+    <div class="section-ref">
+      <div class="label">📌 Key Director Sections</div>
+      <div class="quick-ref">
+        <span class="sec">Sec 86</span><span class="desc">Board composition (min/max directors, independent directors)</span>
+        <span class="sec">Sec 87</span><span class="desc">Corporate body director nomination</span>
+        <span class="sec">Sec 88</span><span class="desc">Qualification shares</span>
+        <span class="sec">Sec 89</span><span class="desc">Disqualification (13 grounds) + independent director bars</span>
+        <span class="sec">Sec 91</span><span class="desc">Remuneration (3% of net profit for full-time directors)</span>
+        <span class="sec">Sec 92</span><span class="desc">Director's declaration within 15 days</span>
+        <span class="sec">Sec 95</span><span class="desc">Powers and delegation</span>
+        <span class="sec">Sec 96</span><span class="desc">Managing director (max 4 years tenure)</span>
+        <span class="sec">Sec 97</span><span class="desc">BOD quorum = 51% of total directors</span>
+        <span class="sec">Sec 105</span><span class="desc">Restrictions requiring special resolution</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 16 ==================== -->
+<div class="topic" id="t16">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 16 · Sections 110–120</div>
+    <h2>Auditor</h2>
+    <span class="exam-freq freq-very-high">Very High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Appointment (Sec 111)</h3>
+    <ul>
+      <li>Appointed from amongst auditors <strong>licensed under prevailing law</strong> (i.e., ICAN members with COP)</li>
+      <li>Public company: appointed by <strong>general meeting</strong></li>
+      <li>Private company: appointed by <strong>BOD</strong></li>
+      <li>If general meeting unable to appoint or auditor resigns → <strong>CRO appoints</strong> (Sec 113)</li>
+      <li>Maximum tenure: <strong>3 consecutive terms</strong> for same company. After 3 terms, can be re-appointed only after a <strong>gap of 3 years</strong></li>
+      <li>Must inform company in writing within <strong>15 days</strong> that he/she is not disqualified</li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Auditor Appointment</div>
+      <p><strong>"3-3-15"</strong>: Max <strong>3</strong> consecutive terms · <strong>3</strong>-year gap before re-appointment · Declare within <strong>15</strong> days</p>
+    </div>
+
+    <h3>Disqualification of Auditor (Sec 112)</h3>
+    <p>The following persons shall <strong>NOT</strong> be qualified as auditor:</p>
+    <ol>
+      <li><strong>Director, advisor</strong> (with regular remuneration), person in management, employee, or <strong>partner</strong> of any of them, or <strong>close relative</strong> of director/partner</li>
+      <li><strong>Debtor</strong> who has borrowed from the company or failed to pay dues</li>
+      <li>Person sentenced to punishment for <strong>audit-related offence</strong> (3 years not elapsed)</li>
+      <li>Person declared <strong>insolvent</strong></li>
+      <li><strong>Substantial shareholder</strong> (≥1% of paid-up capital) or close relative</li>
+      <li>Person sentenced for <strong>corruption, fraud, or criminal offence</strong> involving moral turpitude (1 year not elapsed under Sec 160, 6 months under Sec 161)</li>
+      <li>Director, officer, or substantial shareholder of <strong>another company having interest</strong> in any transaction with the company</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Auditor Disqualification (7 Grounds)</div>
+      <p><strong>"DIDA-SCR"</strong>:<br>
+      <strong>D</strong>irector/employee/partner/relative · <strong>I</strong>nsolvent · <strong>D</strong>ebtor of company · <strong>A</strong>udit offence convicted ·<br>
+      <strong>S</strong>ubstantial shareholder (≥1%) · <strong>C</strong>orruption/fraud convicted · <strong>R</strong>elated company conflict</p>
+    </div>
+
+    <h3>Rights of Auditor (Sec 114)</h3>
+    <ul>
+      <li>Access to books and records <strong>at any time during office hours</strong></li>
+      <li>Right to obtain information and explanations from management</li>
+      <li>Right to attend general meetings</li>
+    </ul>
+
+    <h3>Duties of Auditor (Sec 115)</h3>
+    <ul>
+      <li>Submit audit report addressing <strong>shareholders or appointing authority</strong></li>
+      <li>Certify balance sheet, profit & loss account, and cash flow statement</li>
+      <li>Report whether accounts give a <strong>true and fair view</strong></li>
+      <li>Report whether accounts are in compliance with prevailing law and accounting standards</li>
+      <li>Report on any <strong>irregularities or illegal activities</strong> found</li>
+    </ul>
+
+    <h3>Removal of Auditor (Sec 119)</h3>
+    <p>If auditor breaches code of conduct, acts against company interest, or commits any offense:</p>
+    <ul>
+      <li>Company may lodge complaint with <strong>ICAN</strong></li>
+      <li>Company may <strong>remove auditor by special resolution</strong></li>
+      <li>If removed, company must appoint new auditor within <strong>30 days</strong></li>
+    </ul>
+
+    <div class="penalty-box">
+      <strong>Penalty (Sec 161):</strong> Auditor who does not present audit report → fine NRs. 10,000 to NRs. 50,000.<br>
+      <strong>Penalty (Sec 160(k)):</strong> Auditor who knowingly audits despite being disqualified → fine NRs. 20,000 to NRs. 50,000 or imprisonment up to 2 years or both.
+    </div>
+
+    <div class="section-ref">
+      <div class="label">📌 Key Auditor Sections</div>
+      <div class="quick-ref">
+        <span class="sec">Sec 111</span><span class="desc">Appointment (GM for public, BOD for private; max 3 terms)</span>
+        <span class="sec">Sec 112</span><span class="desc">Disqualification (7 grounds — DIDA-SCR)</span>
+        <span class="sec">Sec 113</span><span class="desc">CRO appoints if GM cannot / auditor resigns</span>
+        <span class="sec">Sec 114</span><span class="desc">Rights (access to books, attend meetings)</span>
+        <span class="sec">Sec 115</span><span class="desc">Duties (true & fair view, report irregularities)</span>
+        <span class="sec">Sec 119</span><span class="desc">Removal (complaint to ICAN, special resolution)</span>
+        <span class="sec">Sec 160(k)</span><span class="desc">Penalty for disqualified auditor auditing</span>
+        <span class="sec">Sec 161</span><span class="desc">Penalty for not submitting report</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 17 ==================== -->
+<div class="topic" id="t17">
+  <div class="topic-header">
+    <div class="topic-num">Topic 17 · Sections 126–135</div>
+    <h2>Liquidation & Winding Up</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Types of Liquidation</h3>
+    <table class="comp-table">
+      <tr><th>Voluntary Liquidation (Sec 126)</th><th>Compulsory Liquidation (Insolvency Act)</th></tr>
+      <tr><td>By shareholders via special resolution</td><td>By Court order</td></tr>
+      <tr><td>Company able to pay debts</td><td>Company unable to pay debts (insolvent)</td></tr>
+      <tr><td>Governed by Companies Act</td><td>Governed by Insolvency Act, 2063</td></tr>
+    </table>
+
+    <h3>Conditions for Voluntary Liquidation (Sec 126(2))</h3>
+    <ul>
+      <li>Company is <strong>able to pay its debts</strong> in full</li>
+      <li>No insolvency review application is pending</li>
+      <li>Company has not become insolvent</li>
+      <li>Adopt <strong>special resolution</strong> in general meeting</li>
+    </ul>
+
+    <h3>Procedure (Sec 127-131)</h3>
+    <ol>
+      <li>Pass special resolution for voluntary liquidation</li>
+      <li>Appoint <strong>liquidator</strong></li>
+      <li>Publish notice in national newspaper</li>
+      <li>Liquidator settles liabilities in <strong>order of priority</strong></li>
+      <li>File final accounts with CRO</li>
+      <li>CRO cancels registration</li>
+    </ol>
+
+    <h3>Priority of Payment in Liquidation (Sec 57 context)</h3>
+    <ol>
+      <li>Costs and expenses of liquidation</li>
+      <li>Secured creditors</li>
+      <li>Employee wages and salaries (priority creditors)</li>
+      <li>Government dues (taxes)</li>
+      <li>Unsecured creditors</li>
+      <li>Preference shareholders</li>
+      <li>Equity shareholders (last)</li>
+    </ol>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Priority of Payment</div>
+      <p><strong>"CSEGH-PE"</strong>: <strong>C</strong>osts · <strong>S</strong>ecured creditors · <strong>E</strong>mployees · <strong>G</strong>overnment · <strong>H</strong>... unsecured (think: <strong>H</strong>opeful creditors) · <strong>P</strong>reference · <strong>E</strong>quity (last in line)</p>
+    </div>
+
+    <h3>Powers of Liquidator (Sec 131)</h3>
+    <p>The liquidator shall exercise all powers which may be exercised by a liquidator under prevailing insolvency law, <em>mutatis mutandis</em>. This includes settling debts, selling assets, filing suits, and distributing surplus.</p>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 18 ==================== -->
+<div class="topic" id="t18">
+  <div class="topic-header">
+    <div class="topic-num">Topic 18 · Section 177</div>
+    <h2>Merger & Amalgamation</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Types of Merger Allowed</h3>
+    <p>Under Sec 177, merger is possible between:</p>
+    <ul>
+      <li>Public company ↔ Public company</li>
+      <li>Private company ↔ Private company</li>
+      <li>Public company → Private company (but the merged entity stands as <strong>public company</strong>)</li>
+      <li>Private company → Public company</li>
+    </ul>
+
+    <h3>Procedure (Sec 177)</h3>
+    <ol>
+      <li>Adopt <strong>special resolution</strong> in general meeting of each company</li>
+      <li>Make application to <strong>CRO within 30 days</strong> setting out:
+        <ul>
+          <li>Copy of special resolution</li>
+          <li>Merger agreement between the companies</li>
+          <li>Details of assets, liabilities, and profit/loss</li>
+          <li>Report on valuation of assets and liabilities</li>
+        </ul>
+      </li>
+      <li>CRO examines and grants approval if satisfied</li>
+      <li>Upon merger: <strong>all property and liabilities</strong> of the merged company devolve on the amalgamated company — Sec 177(5)</li>
+    </ol>
+
+    <div class="key-rule">
+      <div class="label">⚡ Key Rule</div>
+      <p>When a public company merges into a private company, the resulting entity <strong>must remain a public company</strong> (Sec 177(2)). This protects public shareholders.</p>
+    </div>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording</div>
+      <p>"As per Section 177 of the Companies Act, 2063, a public company may, by adopting a special resolution in its general meeting to that effect, be merged with another company. Upon such merger, all the property and liabilities of the company to be merged shall be deemed to have devolved on the company that has been amalgamated."</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 19 ==================== -->
+<div class="topic" id="t19">
+  <div class="topic-header">
+    <div class="topic-num">Topic 19 · Section 142</div>
+    <h2>Holding & Subsidiary Companies</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Control Mechanisms (Sec 142(1))</h3>
+    <p>A holding company may control its subsidiary by:</p>
+    <ol>
+      <li>Holding direct or indirect <strong>control over formation of BOD</strong></li>
+      <li>Holding more than <strong>50% of total shares</strong></li>
+      <li>Controlling more than <strong>50% of voting rights</strong></li>
+    </ol>
+
+    <h3>Chain Subsidiaries (Sec 142(2))</h3>
+    <p>If Company A is subsidiary of Company B, and Company B is subsidiary of Company C → Company A is also subsidiary of Company C.</p>
+
+    <h3>Shares NOT Counted (Sec 142(3))</h3>
+    <p>For determining holding-subsidiary relationship, shares held in the following circumstances shall NOT be recognized:</p>
+    <ul>
+      <li>Shares held by a company <strong>lending credit</strong> accepting shares as security</li>
+      <li>Shares held on behalf of <strong>trust or trust deed</strong> on issue of debentures</li>
+      <li>Shares held by any person <strong>nominated by the holding company</strong></li>
+    </ul>
+
+    <div class="exam-tip">
+      <div class="label">💡 Exam Pattern</div>
+      <p>Often appears as a <strong>numerical case</strong>: "Company A holds X equity shares and Y preference shares in Company B. Is B a subsidiary of A?" — Remember: Count only shares that carry <strong>voting rights</strong>. Preference shares generally don't carry voting rights unless AOA provides otherwise.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 20 ==================== -->
+<div class="topic" id="t20">
+  <div class="topic-header">
+    <div class="topic-num">Topic 20 · Section 185</div>
+    <h2>Company Secretary</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Appointment (Sec 185(1))</h3>
+    <p>A public company with paid-up capital of <strong>NRs. 10 million or more</strong> shall appoint a company secretary who must be a <strong>Nepalese citizen</strong>.</p>
+
+    <h3>Qualifications</h3>
+    <p>Must hold at least one of:</p>
+    <ul>
+      <li>CA from ICAN</li>
+      <li>Master's degree in law or management</li>
+      <li>Such other qualification as prescribed</li>
+    </ul>
+
+    <h3>Functions</h3>
+    <ul>
+      <li>Maintain statutory records and registers</li>
+      <li>Issue notices for BOD and general meetings</li>
+      <li>Ensure compliance with Companies Act and other laws</li>
+      <li>File returns with CRO</li>
+      <li>Advise BOD on legal and procedural matters</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 21 ==================== -->
+<div class="topic" id="t21">
+  <div class="topic-header">
+    <div class="topic-num">Topic 21 · Section 136</div>
+    <h2>De-registration & Cancellation</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>When CRO Can Cancel Registration (Sec 136)</h3>
+    <ol>
+      <li><strong>Promoter's application:</strong> If promoter applies showing failure to commence business, with prescribed fees</li>
+      <li><strong>Default in filing:</strong> If company defaults in submitting returns under Sec 80 or fails to pay fines under Sec 81 for <strong>3 consecutive financial years</strong></li>
+      <li><strong>Other grounds:</strong> As prescribed by the Act</li>
+    </ol>
+
+    <h3>De-registration of Defunct/Defaulting Companies (First Amendment, 2074)</h3>
+    <p>Special provision added by the First Amendment. De-registration is subject to:</p>
+    <ul>
+      <li>Fulfillment of all pending compliances</li>
+      <li>Clearance of all fines and dues</li>
+      <li>Payment of fee (up to 0.5% of paid-up capital, whichever is less)</li>
+    </ul>
+
+    <div class="key-rule">
+      <div class="label">⚡ Key Rule — First Amendment Impact</div>
+      <p>The accumulated fines under Sec 81 for defunct companies can be huge (companies dormant for many years). The First Amendment provided a special de-registration route with capped fees to resolve this backlog.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 22 ==================== -->
+<div class="topic" id="t22">
+  <div class="topic-header">
+    <div class="topic-num">Topic 22 · Section 176</div>
+    <h2>Restriction on Transactions Between Companies</h2>
+    <span class="exam-freq freq-medium">Medium Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>The 60% Rule (Sec 176)</h3>
+    <p>No company shall, directly or indirectly:</p>
+    <ul>
+      <li><strong>Lend money</strong> to another company in excess of <strong>60% of its paid-up capital and free reserves</strong></li>
+      <li><strong>Provide guarantee</strong> against a loan in excess of 60%</li>
+      <li><strong>Invest in shares</strong> of another company in excess of 60%</li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Inter-Company Restriction</div>
+      <p><strong>"LGI-60"</strong>: <strong>L</strong>end · <strong>G</strong>uarantee · <strong>I</strong>nvest — all capped at <strong>60%</strong> of paid-up capital + free reserves</p>
+    </div>
+
+    <div class="pro-wording">
+      <div class="label">✍️ Professional Wording</div>
+      <p>"As per Section 176 of the Companies Act, 2063, no company shall, where directly or indirectly, lend money to another company in excess of an amount that is sixty percent of its paid-up capital and free reserves, or provide guarantee against a loan in excess of such amount, or invest in the shares of another company exceeding such limit."</p>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== TOPIC 23 ==================== -->
+<div class="topic" id="t23">
+  <div class="topic-header" style="--section-marker: #c0392b;">
+    <div class="topic-num">Topic 23 · Sections 160–161</div>
+    <h2>Punishments & Penalties</h2>
+    <span class="exam-freq freq-high">High Frequency</span>
+  </div>
+  <div class="topic-body">
+    <h3>Section 160 — Major Offences</h3>
+    <p>Fine up to <strong>NRs. 50,000</strong> or imprisonment up to <strong>2 years</strong> or <strong>both</strong> for:</p>
+    <ul>
+      <li>Publishing false statements in prospectus maliciously/deliberately</li>
+      <li>Preparing false financial accounts (overstating assets/profit for dividend purposes)</li>
+      <li>Carrying on transactions <strong>ultra vires</strong> (beyond MOA objectives)</li>
+      <li>Issuing shares/debentures without complying with the Act</li>
+      <li>Auditor knowingly auditing despite being disqualified — <strong>Sec 160(k)</strong></li>
+      <li>Destroying, mutilating, or falsifying books/documents</li>
+    </ul>
+
+    <h3>Section 161 — Lesser Offences</h3>
+    <p>Fine <strong>NRs. 10,000 to NRs. 50,000</strong> for:</p>
+    <ul>
+      <li>Auditor not presenting audit report</li>
+      <li>Failure to maintain proper books of accounts</li>
+      <li>Non-compliance with CRO directions</li>
+    </ul>
+
+    <h3>Section 81 — Fines for Late Filing</h3>
+    <p>Tiered fines based on paid-up capital:</p>
+    <ul>
+      <li>Up to NRs. 25 lakh: NRs. 1,000 fine</li>
+      <li>NRs. 25 lakh to 1 crore: NRs. 2,000</li>
+      <li>NRs. 1 crore to 5 crore: NRs. 3,000</li>
+      <li>Above NRs. 5 crore: NRs. 4,000</li>
+    </ul>
+
+    <div class="mnemonic">
+      <div class="label">🧠 Mnemonic — Sec 160 vs 161</div>
+      <p><strong>160 = Serious</strong> (up to 50k fine + 2 years prison + both)<br>
+      <strong>161 = Lighter</strong> (10k-50k fine only, no imprisonment)</p>
+    </div>
+
+    <h3>Key Deadlines & Filing Summary</h3>
+    <table class="comp-table">
+      <tr><th>Document/Action</th><th>Section</th><th>Deadline</th></tr>
+      <tr><td>Director's declaration</td><td>Sec 92(3)</td><td>Within 15 days of assuming office</td></tr>
+      <tr><td>Record book of directors & secretary</td><td>Sec 107(2)</td><td>Within 15 days</td></tr>
+      <tr><td>Appointment of auditor</td><td>Sec 111(1)</td><td>Within 15 days</td></tr>
+      <tr><td>Financial statements (private co.)</td><td>Sec 109(1)</td><td>Within 6 months of FY end</td></tr>
+      <tr><td>Return of AGM to CRO</td><td>Sec 80</td><td>Within 30 days of AGM</td></tr>
+      <tr><td>Merger application to CRO</td><td>Sec 177</td><td>Within 30 days of resolution</td></tr>
+      <tr><td>Buyback notification to CRO</td><td>Sec 61(5)</td><td>Within 30 days</td></tr>
+      <tr><td>Share cancellation after buyback</td><td>Sec 61(7)</td><td>Within 120 days</td></tr>
+      <tr><td>Office address after incorporation</td><td>Sec 184</td><td>Within 3 months</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ==================== GLOSSARY ==================== -->
+<div class="topic" id="glossary">
+  <div class="topic-header" style="--section-marker: #2d7a4f;">
+    <div class="topic-num">Professional Language Reference</div>
+    <h2>Phrases & Terminology That Score Marks</h2>
+  </div>
+  <div class="topic-body">
+    <h3>Opening Phrases for Answers</h3>
+    <ul>
+      <li>"As per Section ___ of the Companies Act, 2063..."</li>
+      <li>"The Companies Act, 2063 has made provisions regarding [topic] as follows..."</li>
+      <li>"Section ___ of the Companies Act, 2063 prescribes about [topic] as follows..."</li>
+      <li>"Notwithstanding anything contained elsewhere in this Act..." (for exceptions)</li>
+      <li>"Subject to the provisions contained in this Act and the articles of association..."</li>
+    </ul>
+
+    <h3>Applying Law to Facts</h3>
+    <ul>
+      <li>"In the given case / In the instant case / In the present case..."</li>
+      <li>"This is in contravention of the provisions of Section ___..."</li>
+      <li>"This is in accordance with the legal provisions stated above..."</li>
+      <li>"The action of [person] is not valid as it violates Section ___..."</li>
+      <li>"Therefore, [person/company] shall be liable to..."</li>
+    </ul>
+
+    <h3>Concluding Phrases</h3>
+    <ul>
+      <li>"Therefore, in light of the above legal provisions, the action is [valid/invalid]..."</li>
+      <li>"Hence, [company/person] is required to comply with the provisions of Section ___..."</li>
+      <li>"Any person contravening these provisions shall be punished under Section ___..."</li>
+      <li>"Accordingly, the legal position in the given case is as follows..."</li>
+    </ul>
+
+    <h3>Key Legal Terms (Use These Precisely)</h3>
+    <table class="comp-table">
+      <tr><th>Term</th><th>What It Means / When to Use</th></tr>
+      <tr><td><strong>Ultra vires</strong></td><td>Beyond the powers of the company (beyond MOA objectives)</td></tr>
+      <tr><td><strong>Intra vires</strong></td><td>Within the powers of the company</td></tr>
+      <tr><td><strong>Mutatis mutandis</strong></td><td>"With necessary changes" — used when applying provisions analogously</td></tr>
+      <tr><td><strong>Prima facie</strong></td><td>"At first sight" — on the face of it</td></tr>
+      <tr><td><strong>Moral turpitude</strong></td><td>Conduct contrary to community standards of justice and honesty</td></tr>
+      <tr><td><strong>Lien</strong></td><td>Company's right to retain shares until dues are paid</td></tr>
+      <tr><td><strong>Forfeiture</strong></td><td>Cancellation of shares for non-payment of calls</td></tr>
+      <tr><td><strong>Quorum</strong></td><td>Minimum number of members required for valid meeting</td></tr>
+      <tr><td><strong>Proxy</strong></td><td>Person authorized to attend/vote on behalf of shareholder</td></tr>
+      <tr><td><strong>Prospectus</strong></td><td>Document inviting public to subscribe to securities</td></tr>
+      <tr><td><strong>Close relative (Sec 2(z9))</strong></td><td>Partition shareholder in joint family, spouse, parents, in-laws, siblings, children, grandchildren</td></tr>
+      <tr><td><strong>Free reserves</strong></td><td>Reserves available for distribution as dividends (not capital reserves)</td></tr>
+      <tr><td><strong>Special resolution</strong></td><td>Requires 75% of votes cast in favor</td></tr>
+      <tr><td><strong>Ordinary resolution</strong></td><td>Requires simple majority (>50%)</td></tr>
+    </table>
+
+    <h3>Number Anchors — All Critical Numbers in One Place</h3>
+    <table class="comp-table">
+      <tr><th>Number</th><th>What It Relates To</th></tr>
+      <tr><td><strong>NRs. 10 million</strong></td><td>Min. paid-up capital for public company (Sec 11); Threshold for company secretary (Sec 185)</td></tr>
+      <tr><td><strong>NRs. 50</strong></td><td>Min. face value per share for public company (Sec 27)</td></tr>
+      <tr><td><strong>50%</strong></td><td>Max application money on face value (Sec 27)</td></tr>
+      <tr><td><strong>51%</strong></td><td>Quorum for public company GM and BOD meeting</td></tr>
+      <tr><td><strong>75%</strong></td><td>Votes needed for special resolution</td></tr>
+      <tr><td><strong>5%</strong></td><td>Substantial shareholder threshold for public company (Sec 50); Dissatisfied shareholders can approach Court (Sec 30)</td></tr>
+      <tr><td><strong>10%</strong></td><td>Substantial shareholder for private; Shareholders can demand EGM (Sec 82)</td></tr>
+      <tr><td><strong>60%</strong></td><td>Max inter-company loan/guarantee/investment (Sec 176)</td></tr>
+      <tr><td><strong>3%</strong></td><td>Max performance incentive for full-time directors (Sec 91)</td></tr>
+      <tr><td><strong>3 terms / 3 years</strong></td><td>Max auditor tenure / cooling off gap (Sec 111)</td></tr>
+      <tr><td><strong>4 years</strong></td><td>Max MD tenure at a time (Sec 96)</td></tr>
+      <tr><td><strong>20 years</strong></td><td>Max tenure for preference shares before redemption (Sec 65)</td></tr>
+      <tr><td><strong>21 years</strong></td><td>Min. age for director (Sec 89)</td></tr>
+      <tr><td><strong>21 days / 15 days</strong></td><td>Notice for AGM / EGM (Sec 67)</td></tr>
+      <tr><td><strong>30 days</strong></td><td>Return of AGM to CRO; Merger application; Buyback notification; EGM convening by BOD</td></tr>
+      <tr><td><strong>45 days</strong></td><td>Dividend distribution deadline (Sec 182); Max register closure days (Sec 46)</td></tr>
+      <tr><td><strong>48 hours</strong></td><td>Proxy notice before meeting (Sec 71)</td></tr>
+      <tr><td><strong>120 days</strong></td><td>Cancel buyback shares (Sec 61)</td></tr>
+      <tr><td><strong>2 years</strong></td><td>No re-issue of buyback class; Max imprisonment under Sec 160</td></tr>
+      <tr><td><strong>0.5%</strong></td><td>Max de-registration fee of paid-up capital (First Amendment)</td></tr>
+    </table>
+
+    <div class="exam-tip">
+      <div class="label">💡 Final Exam Strategy</div>
+      <p><strong>For every answer, follow this formula:</strong><br><br>
+      (1) <strong>Cite the Section</strong> — "As per Section ___ of the Companies Act, 2063..."<br>
+      (2) <strong>State the Provision</strong> — Quote or paraphrase the legal provision fully<br>
+      (3) <strong>Apply to Facts</strong> (for case questions) — "In the given case, [person] has [action]. This is [valid/invalid] because..."<br>
+      (4) <strong>Conclude</strong> — "Therefore, [consequence/remedy/penalty]..."<br><br>
+      Even if you don't remember the exact section number, write "As per the relevant provisions of the Companies Act, 2063..." — you still get marks for knowing the provision itself. The section number is a bonus, not a requirement for passing.</p>
+    </div>
+  </div>
+</div>
+
+<div style="text-align:center; padding: 40px 20px 60px; color: var(--text3); font-size: 0.82rem;">
+  <p>Built from analysis of 138 past exam questions (2003–2022) · ICAN CAP-III Paper 4</p>
+  <p style="margin-top: 6px;">After reading this, create your own One-Page Map for retention. Then test yourself by closing this document and writing what you remember.</p>
+</div>
+
+</div>
+<script>
+const topics = document.querySelectorAll('.topic');
+const toc = document.querySelector('.toc');
+const backBtn = document.getElementById('backBtn');
+const header = document.querySelector('.doc-header');
+const topicIds = Array.from(topics).map(t => t.id);
+
+// Add prev/next nav to each topic
+topics.forEach((topic, i) => {
+  const nav = document.createElement('div');
+  nav.className = 'topic-nav';
+  const prevId = i > 0 ? topicIds[i-1] : null;
+  const nextId = i < topicIds.length - 1 ? topicIds[i+1] : null;
+  const prevLabel = prevId ? topics[i-1].querySelector('.topic-header h2').textContent : '';
+  const nextLabel = nextId ? topics[i+1].querySelector('.topic-header h2').textContent : '';
+  nav.innerHTML = `
+    <a ${prevId ? `onclick="showTopic('${prevId}')"` : ''} class="${prevId ? '' : 'disabled'}">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+      ${prevLabel ? prevLabel.slice(0,30) + (prevLabel.length > 30 ? '…' : '') : 'Previous'}
+    </a>
+    <a ${nextId ? `onclick="showTopic('${nextId}')"` : ''} class="${nextId ? '' : 'disabled'}">
+      ${nextLabel ? nextLabel.slice(0,30) + (nextLabel.length > 30 ? '…' : '') : 'Next'}
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+    </a>
+  `;
+  topic.appendChild(nav);
+});
+
+function showTopic(id) {
+  topics.forEach(t => t.classList.remove('active'));
+  const target = document.getElementById(id);
+  if (target) {
+    target.classList.add('active');
+    toc.style.display = 'none';
+    backBtn.classList.add('visible');
+    const idx = topicIds.indexOf(id);
+    header.querySelector('h1').dataset.original = header.querySelector('h1').dataset.original || header.querySelector('h1').textContent;
+    header.querySelector('.sub').dataset.original = header.querySelector('.sub').dataset.original || header.querySelector('.sub').textContent;
+    header.querySelector('h1').textContent = target.querySelector('.topic-header h2').textContent;
+    header.querySelector('.sub').textContent = `Topic ${idx + 1} of ${topicIds.length}`;
+    header.style.padding = '32px 24px 28px';
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+}
+
+function showTOC() {
+  topics.forEach(t => t.classList.remove('active'));
+  toc.style.display = '';
+  backBtn.classList.remove('visible');
+  header.querySelector('h1').textContent = header.querySelector('h1').dataset.original || 'Companies Act, 2063';
+  header.querySelector('.sub').textContent = header.querySelector('.sub').dataset.original || 'Everything You Need to Remember — A Complete Study Guide for CAP-III Paper 4';
+  header.style.padding = '';
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Intercept TOC link clicks
+toc.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', function(e) {
+    e.preventDefault();
+    const id = this.getAttribute('href').replace('#', '');
+    showTopic(id);
+  });
+});
+
+// Handle browser back button
+window.addEventListener('popstate', showTOC);
+
+// Handle direct URL hash on load
+if (window.location.hash) {
+  const id = window.location.hash.replace('#', '');
+  if (document.getElementById(id)) showTopic(id);
+}
+</script>
+</body>
+</html>
